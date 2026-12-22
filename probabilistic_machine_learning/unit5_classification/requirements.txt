@@ -1,0 +1,23 @@
+# Core
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.3        # LogisticRegression(penalty=None) needs >=1.2
+
+# Plotting
+matplotlib>=3.8
+seaborn>=0.13
+
+# Notebooks
+jupyter
+ipykernel
+ipywidgets>=8            # LikePP uses a Dropdown widget
+
+# Data caching
+pyarrow>=14              # parquet files in data/
+
+# Statistics
+statsmodels>=0.14        # logistic MLE with standard errors, to check our IRLS version
+
+# Testing
+pytest>=8
