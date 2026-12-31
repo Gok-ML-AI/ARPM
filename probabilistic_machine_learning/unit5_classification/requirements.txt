@@ -14,7 +14,7 @@ ipykernel
 ipywidgets>=8            # LikePP uses a Dropdown widget
 
 # Data caching
-pyarrow>=14              # parquet files in data/
+pyarrow>=14,<20          # newer pyarrow needs NumPy 2; this environment uses NumPy 1.26
 
 # Statistics
 statsmodels>=0.14        # logistic MLE with standard errors, to check our IRLS version
